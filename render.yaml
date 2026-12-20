@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: krishna-infotech
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: BUSINESS_EMAIL
+        value: krishnainfotech1210@gmail.com
+      - key: BUSINESS_PHONE
+        value: +919099654240
+      - key: BUSINESS_ADDRESS
+        sync: false
