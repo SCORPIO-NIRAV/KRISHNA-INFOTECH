@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10243b">
+  <meta name="description" content="Krishna Infotech digital services and secure online payments.">
+  <link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/style.css">
+  <title>Krishna Infotech | Digital Services</title>
+</head>
+<body>
+<nav><a class="brand" href="/"><span>KI</span> KRISHNA INFOTECH</a><div><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<header class="hero"><div class="tag">DIGITAL SERVICES</div><h1>Simple digital solutions.<br><em>Secure and reliable.</em></h1><p>Digital assistance and technology services for individuals and businesses.</p><a class="btn" href="#pay">Make a Payment</a></header>
+<main>
+<section id="services"><div class="eyebrow">WHAT WE DO</div><h2>Our Services</h2><div class="cards">
+<article><b>01</b><h3>Digital Assistance</h3><p>Guidance and assistance for routine digital tasks and online processes.</p></article>
+<article><b>02</b><h3>Technical Support</h3><p>Basic troubleshooting guidance and support for digital tools and services.</p></article>
+<article><b>03</b><h3>Software &amp; IT Services</h3><p>Technology-related assistance and software support based on the agreed scope.</p></article>
+</div><p class="note">Only services actually offered by the business should be advertised or charged for. Replace or remove any service description that does not apply.</p></section>
+<section id="about" class="split"><div><div class="eyebrow">ABOUT US</div><h2>About Krishna Infotech</h2></div><p>Krishna Infotech provides digital-service assistance. We aim to communicate the scope, price and delivery expectations clearly before accepting a payment. Please contact us if you need clarification about a service before ordering.</p></section>
+<section id="pay" class="payment"><div><div class="eyebrow">SECURE CHECKOUT</div><h2>Make a Payment</h2><p>Enter the details and amount agreed for your service. You will be redirected to Razorpay Checkout.</p></div>
+<form id="payForm"><label>Customer name<input id="name" maxlength="100" required placeholder="Your name"></label><label>Service / reference ID<input id="reference" maxlength="100" placeholder="Service or reference"></label><label>Amount (INR)<input id="amount" type="number" min="1" max="500000" step=".01" required placeholder="Amount agreed"></label><button class="btn" id="payBtn">Continue to secure payment →</button><div id="message" role="status"></div><small>Do not enter card details, UPI PIN, CVV or OTP on this website. Payment details are handled by Razorpay.</small></form></section>
+<section id="contact" class="split"><div><div class="eyebrow">GET IN TOUCH</div><h2>Contact</h2></div><div><p>Email: <a href="mailto:krishnainfotech1210@gmail.com">krishnainfotech1210@gmail.com</a></p><p>Phone: <a href="tel:+919099654240">+91 9099654240</a></p><p>Address: <span>Update your real business address before publishing.</span></p></div></section>
+</main>
+<footer><b>KRISHNA INFOTECH</b><div><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms &amp; Conditions</a><a href="/refund.html">Refund &amp; Cancellation</a></div><small>© <span id="year"></span> Krishna Infotech</small></footer>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script><script src="/app.js"></script>
+<script>if("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js");</script>
+</body></html>
